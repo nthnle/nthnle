@@ -419,7 +419,7 @@ card("lanledger", ROUTER, {"D": INK, "M": SKY, "S": YELLOW, "L": PEACH}, "#d6ecf
      "RASPBERRY PI")
 card("focus-assistant", LAMP, {"D": INK, "M": PEACH}, "#ffe6d1", PEACH,
      "A desk focus coach with voice commands, an e-ink panel and a camera that notices your phone.",
-     "OPEN MODEL")
+     "RASPBERRY PI")
 card("kitchen-hub", FRIDGE, {"D": INK, "S": WHITE, "M": PEACH, "L": YELLOW}, "#dcf7ec", MINT,
      "Family calendar, chores, groceries and photos for a kitchen screen, edited from your phone.",
      "ANY WINDOWS PC")

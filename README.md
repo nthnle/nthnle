@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/nthnle/lanledger"><img src="assets/card-lanledger.svg" alt="lanledger: see every device on your home network, what it is doing, and block what you don't want. Runs on a Raspberry Pi." width="32%"></a>
-  <a href="https://github.com/nthnle/focus-assistant"><img src="assets/card-focus-assistant.svg" alt="focus-assistant: a desk focus coach with voice commands, an e-ink panel and a camera that notices your phone. Powered by an open model." width="32%"></a>
+  <a href="https://github.com/nthnle/focus-assistant"><img src="assets/card-focus-assistant.svg" alt="focus-assistant: a desk focus coach with voice commands, an e-ink panel and a camera that notices your phone. Runs on a Raspberry Pi." width="32%"></a>
   <a href="https://github.com/nthnle/kitchen-hub"><img src="assets/card-kitchen-hub.svg" alt="kitchen-hub: family calendar, chores, groceries and photos for a kitchen screen, edited from your phone. Runs on any Windows PC." width="32%"></a>
 </p>
 
