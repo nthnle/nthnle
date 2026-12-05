@@ -89,22 +89,34 @@ FONT = {
 }
 
 # ---------- sprites (D/M/S/L = palette slots, "." = transparent) ----------
-SHIELD = [
-    ".DDDDDDDDDDD.",
-    "DSSSSSMMMMMMD",
-    "DSMMMMMMMMMMD",
-    "DSMMMLLLMMMMD",
-    "DSMMMLLLMMMMD",
-    "DSMMMMLMMMMMD",
-    "DSMMMMLMMMMMD",
-    "DMMMMMMMMMMMD",
-    ".DMMMMMMMMMD.",
-    ".DMMMMMMMMMD.",
-    "..DMMMMMMMD..",
-    "...DMMMMMD...",
-    "....DMMMD....",
-    ".....DMD.....",
-    "......D......",
+# The owl from nathanle.info's logo; O = eyes.
+OWL = [
+    "DD........................................DD",
+    "DDDDD..................................DDDDD",
+    ".DDDDDDD............................DDDDDDD.",
+    ".DDD.DDDDDD......................DDDDDD.DDD.",
+    ".DDD....DDDDD..................DDDDD....DDD.",
+    ".DDD......DDDDDD............DDDDDD......DDD.",
+    "..DDD.......DDDDD..........DDDDD.......DDD..",
+    "..DDD.........DDDDD......DDDDD.........DDD..",
+    "..DDD.........DDDDDD....DDDDDD.........DDD..",
+    "..DDD...........DDDD....DDDD...........DDD..",
+    "..DDD...........DDDD....DDDD...........DDD..",
+    "..DDD...........DDDD.DD.DDDD...........DDD..",
+    "..DDD............DDDDDDDDDD............DDD..",
+    "...DDD...........DDDDDDDDDD...........DDD...",
+    "...DDD..DDDDDDD..DDDD..DDDD..DDDDDDD..DDD...",
+    "...DDD.DDDDDDDDDDDDDD..DDDDDDDDDDDDDD.DDD...",
+    "...DDDDDDDDOOODDDDDDD..DDDDDDDOOODDDDDDDD...",
+    "...DDDDDD.OOOOODDDDDD..DDDDDDOOOOO.DDDDDD...",
+    "...DDDDDD.OOOOODDDDDDDDDDDDDDOOOOO.DDDDDD...",
+    "...DDDDDD.OOOOODDDDDDDDDDDDDDOOOOO.DDDDDD...",
+    "...DDDDDD..OOODDDDDDDDDDDDDDDDOOO..DDDDDD...",
+    "...DDDDDDD...DDDDDDDDDDDDDDDDDD...DDDDDDD...",
+    "...DDD.DDDDDDDDDDDDDDDDDDDDDDDDDDDDDD.DDD...",
+    "...DDD..DDDDDDDDDDDDDDDDDDDDDDDDDDDD..DDD...",
+    ".........DDDDD......DDDD......DDDDD.........",
+    ".....................DD.....................",
 ]
 ROUTER = [
     "................",
@@ -281,7 +293,7 @@ def banner():
     title = "HI, I'M NATHAN"
     sub1 = "SECURITY ENGINEER * HOUSTON, TX"
     sub2 = "BUILDING SMALL TOOLS FOR THE HOME"
-    tx = 14 + 26 + 12
+    tx = 14 + len(OWL[0]) + 12
     cursor_x = tx + width(title, 2) + 4
     sub2_w = width("> " + sub2) + 1
     box_w = max(cursor_x + 10, tx + width(sub1) + 3, tx + sub2_w + 3) + 14
@@ -294,7 +306,9 @@ def banner():
             if ((x - t) // 6 + (y - t) // 6) % 2 == 0:
                 c.put(x, y, CHECK_A)
 
-    c.sprite(SHIELD, {"D": INK, "M": LILAC, "S": WHITE, "L": INK}, 14, (box_h - 30) // 2, scale=2)
+    owl_y = (box_h - len(OWL)) // 2
+    c.sprite(OWL, {"D": YELLOW, "O": YELLOW}, 16, owl_y + 2)  # offset shadow, like the title
+    c.sprite(OWL, {"D": INK, "O": PEACH}, 14, owl_y)
 
     c.text(title, tx + 2, 14, YELLOW, scale=2)
     c.text(title, tx, 12, INK, scale=2)
@@ -315,7 +329,7 @@ def banner():
 
     # twinkling sparkles (plus shapes) in empty spots
     busy = [
-        (12, (box_h - 30) // 2 - 2, 30, 34),               # shield
+        (12, owl_y - 2, len(OWL[0]) + 4, len(OWL) + 4),    # owl
         (tx - 5, 10, cursor_x + 12 - (tx - 5), 18),         # title + cursor
         (tx - 5, 32, max(width(sub1), sub2_w) + 10, 33),    # subtitles
     ]
