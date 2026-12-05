@@ -323,6 +323,6 @@ icon(LAMP, "icon-focus-assistant")
 icon(FRIDGE, "icon-kitchen-hub")
 chips(
     ["PYTHON", "JAVASCRIPT", "TYPESCRIPT", "JAVA", "POWERSHELL",
-     "LINUX", "RASPBERRY PI", "DOCKER", "AWS", "GIT"],
+     "LINUX", "RASPBERRY PI", "AWS", "GIT"],
     "tool-chips",
 )
