@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Hi, I'm Nathan. Security engineer in Houston, TX, building small tools for the home." width="100%">
+  <a href="https://nathanle.info"><img src="assets/banner.svg" alt="Hi, I'm Nathan. Security engineer in Houston, TX, building small tools for the home." width="100%"></a>
 </p>
 
 <p align="center"><a href="https://nathanle.info">nathanle.info</a></p>
